@@ -156,10 +156,12 @@ export const SHOTS = [
     fov: [32, 34],
   },
   {
-    id: 9, name: 'Spore fall — back to the colony', t0: 27.0, t1: 30.0, ease: 'easeOutCubic',
-    // Starts exactly on shot 8's end pose, so this reads as one continuous
-    // crane. easeOut gets us past the bare middle of the stem quickly and
-    // holds on the colony, which is the payoff the line is describing.
+    id: 9, name: 'Spore fall — back to the colony', t0: 27.0, t1: 30.0, ease: 'easeInOutCubic',
+    // Starts exactly on shot 8's end pose AND with the same easing, so the
+    // crane is continuous in velocity as well as position — easeOutCubic here
+    // began at full speed against shot 8's zero-velocity end and read as a
+    // jerk. Slow off the stalk, quick through the bare middle of the stem,
+    // settling on the colony, which is the payoff the line describes.
     cam: { p0: [1.85, 10.60, 2.95], p1: [3.40, 1.95, 6.40], l0: [0.05, 10.30, 1.02], l1: [0.30, 0.70, 1.05] },
     fov: [34, 46],
   },
