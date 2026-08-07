@@ -1,0 +1,7 @@
+node_modules/
+# 900 intermediate PNGs (~1.5GB) — regenerate with `node render.mjs`
+frames/
+out/contact-sheet.png
+out/smoke.png
+out/detail.png
+out/i*.png

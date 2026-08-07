@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ophiocordyceps — 3D Short</title>
+<style>
+  html,body{margin:0;padding:0;background:#000;overflow:hidden;height:100%;}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;}
+  /* Canvas is always 1080x1920 internally; CSS only scales it for preview. */
+  #stage{width:auto;height:100vh;aspect-ratio:1080/1920;display:block;}
+  body.render #wrap{align-items:flex-start;justify-content:flex-start;}
+  body.render #stage{width:1080px;height:1920px;}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="stage" width="1080" height="1920"></canvas></div>
+<script>if(location.search.includes('render=1'))document.body.classList.add('render');</script>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
